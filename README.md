@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+![Tapera Mashandudze — Security+ Certified, Junior GRC & Data Analyst, Stats Postgrad](./profilebanner.png)
 <!--
 **tapmash/tapmash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
